@@ -1,0 +1,5 @@
+tex/*.npy
+output/*.mp4
+output/*.png
+output/*.txt
+__pycache__/
